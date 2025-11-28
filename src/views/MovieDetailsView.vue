@@ -13,7 +13,7 @@
         <v-img
           :src="posterUrl(movie.poster_path)"
           height="420"
-          cover
+          contain
           class="rounded-lg"
         >
           <template #error>

@@ -59,10 +59,12 @@
           hover
         >
           <v-img
-            :src="posterUrl(movie.poster_path)"
-            height="240"
-            cover
-          >
+          :src="posterUrl(movie.poster_path)"
+          height="300"
+          contain
+          class="rounded-lg bg-black"
+        >
+
             <template #error>
               <div class="d-flex align-center justify-center fill-height">
                 Sin imagen
